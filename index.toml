@@ -6,7 +6,7 @@ hash = "d5975c98a5eb3ed463e4588df29fc624c6f72f06a2f3df0506f126f05d5804c2"
 
 [[files]]
 file = "README.md"
-hash = "7cf5e1fe76f45e5a61786ec76fa35c3a148cd7b5294f4948425e715340599cd7"
+hash = "01aaf3304d99ed5e59996450f967ba7eeab3c59ded3f0dab98853a1db30003ec"
 
 [[files]]
 file = "isaidstopthat.jpg"
@@ -275,6 +275,10 @@ hash = "ee774b72135450ef9db1c7a75837304f30d05c3541e3a348c4f5769ab0f04912"
 [[files]]
 file = "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar"
 hash = "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
+
+[[files]]
+file = "mods/msmpcreateaddons-1.0.0.jar"
+hash = "4e2340208887c412f337521fb8fbe1af323ef6b2891c85856ff7dbb2239f11db"
 
 [[files]]
 file = "mods/msmpcreateclientmod-1.0.6.jar"
