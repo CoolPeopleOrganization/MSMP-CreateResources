@@ -1,12 +1,12 @@
 name = "MSMP Create"
 author = "Rook & Colezy"
-version = "1.1.21"
+version = "1.1.22"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ec2d308d669ab9b49c6b881c812f8fb2ddbf24db242acbe4997a97899b8f45ce"
+hash = "d0b868b0a976b919ea734ff1c0b0522b7aa78ccdc245a9411bb44f56fedf2f3f"
 
 [versions]
 minecraft = "1.21.1"
