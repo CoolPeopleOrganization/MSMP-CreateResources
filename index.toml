@@ -141,8 +141,8 @@ file = "mods/create_connected-1.3.3-mc1.21.1.jar"
 hash = "0c5eb9ffb5c8d71e6e2a39023feb85c51adfb10d38949bc47c4abbd53b351a4f"
 
 [[files]]
-file = "mods/create_drugs-1.1.0.jar"
-hash = "c0b9c527b01d967e83a08c47fd09bc3dcf8ddc63e7ca3d4cfd113d2d742f3eb9"
+file = "mods/create_drugs-1.2.0.jar"
+hash = "63bd01dd1cf2b696740780990912e0fcfffa3ff4e2deb0cc8b7be85e50d627a0"
 
 [[files]]
 file = "mods/create_ltab-4.1.0.jar"
@@ -163,6 +163,10 @@ hash = "6e10ee40da0f5ffa1052c4eb9236fb52384d0793460b2da933f2228894850cf2"
 [[files]]
 file = "mods/create_submarine-3.4.8.jar"
 hash = "fbba14e1fd94420903f6515820378fd76eba935edef6914f36faa42db84816ef"
+
+[[files]]
+file = "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
+hash = "b95dcdd43c859eaf1825f33b2b4c42226187a1e875d368b0b24ed0be1e0fa1b0"
 
 [[files]]
 file = "mods/createaddition-1.7.2.jar"
@@ -371,6 +375,10 @@ hash = "0824bdd7cd5b5654eeb05dc9b62b42003b081b781009c38dc83ee1e106ca4ce2"
 [[files]]
 file = "mods/travelersbackpack-neoforge-1.21.1-10.1.40.jar"
 hash = "b00b29622d0950470ad60497c0682d25e8f1327afe7dab2551fa53d2691fe2cb"
+
+[[files]]
+file = "mods/uncrafteverything-2.1.7+1.21.1-neoforge.jar"
+hash = "62f04474aedf6885dd12fe16f46fa2e47e08a479d430358335cd8577c07be4cf"
 
 [[files]]
 file = "mods/veinminer-client-neoforge-2.11.2+1.21.1.jar"
