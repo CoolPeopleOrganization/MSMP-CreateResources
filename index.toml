@@ -185,6 +185,10 @@ file = "mods/createdieselgenerators-1.21.1-1.3.15.jar"
 hash = "56ef1d574278fc311f1ffa223dbd613077b899354a18d01ae8dca2578a4e2990"
 
 [[files]]
+file = "mods/creategoggles-1.21.1-6.1.1-[NEOFORGE].jar"
+hash = "f08ff14c72ff15de9b3c87200ad06115ff48c73ac21458e038d6e137e162a907"
+
+[[files]]
 file = "mods/createliquidfuel-3.0.0-1.21.1.jar"
 hash = "6b0ccd1579f59d13b927d7462a1f3c60b1069da967e54d3fb5629dbe2ff89216"
 
