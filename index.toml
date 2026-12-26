@@ -129,6 +129,10 @@ file = "mods/create-enchantment-industry-2.4.2.jar"
 hash = "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef"
 
 [[files]]
+file = "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
+hash = "598bb668a67e9e9c7726c410654e01cf1f17203cba8f8b9ae25d493d31129987"
+
+[[files]]
 file = "mods/create_aeronautics_toolgun-0.3.6.jar"
 hash = "57db4e5b8e52c208a73764a5d0c8bc70fc61a62b96349e12b092dcd0b344874a"
 
@@ -145,12 +149,24 @@ file = "mods/create_drugs-1.2.0.jar"
 hash = "63bd01dd1cf2b696740780990912e0fcfffa3ff4e2deb0cc8b7be85e50d627a0"
 
 [[files]]
+file = "mods/create_factory-0.7b-1.21.1.jar"
+hash = "a2dc0e9dd3c894e1373512035a6483701827a42e1f3da334da9457c124639f6e"
+
+[[files]]
+file = "mods/create_hypertube-0.6.1-NEOFORGE.jar"
+hash = "4f6ae73e4b5f5c252682ea860d614a04dbaea24d10792ba2907f9e662d9a1d29"
+
+[[files]]
 file = "mods/create_ltab-4.1.0.jar"
 hash = "d19e9de5496ba79dc8de7688adaab901af98c3b9281aae723d29ec97a2cf4d11"
 
 [[files]]
 file = "mods/create_netherless-2.0.0-1.21.1.jar"
 hash = "67b3d46046eb9c661825df4f6d72098b4e7bdf2918c5b797b16d66ee957e189d"
+
+[[files]]
+file = "mods/create_plunger_plus-1.0.jar"
+hash = "9bf04e6b492be79b1f4c760b1eb4ff2c9b0d1ba06a215c319f2c55f45edfaa9a"
 
 [[files]]
 file = "mods/create_power_loader-2.0.5-mc1.21.1.jar"
@@ -165,6 +181,10 @@ file = "mods/create_submarine-3.4.8.jar"
 hash = "fbba14e1fd94420903f6515820378fd76eba935edef6914f36faa42db84816ef"
 
 [[files]]
+file = "mods/create_trimmed.jar"
+hash = "77c94f473baee87f89bd6793da0e3425c578425ca31af148b2840221ea79f19a"
+
+[[files]]
 file = "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
 hash = "b95dcdd43c859eaf1825f33b2b4c42226187a1e875d368b0b24ed0be1e0fa1b0"
 
@@ -175,6 +195,10 @@ hash = "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
 [[files]]
 file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
 hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
+
+[[files]]
+file = "mods/createcobblestone-1.5.1+neoforge-1.21.1-160.jar"
+hash = "2ba64507b1524ffc74f706455bb7bf47e939740683653fab5a62e3a3cabee584"
 
 [[files]]
 file = "mods/createdeco-2.1.3.jar"
@@ -211,6 +235,10 @@ hash = "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e"
 [[files]]
 file = "mods/dynamiccrosshair-9.11+1.21.1-neoforge.jar"
 hash = "2259d04512cccce9796e6975483e3ddf48f69678dbf42b7e9cff38da3095f4f0"
+
+[[files]]
+file = "mods/dynamicvillage-v0.5.1-1.21.1.jar"
+hash = "ce807484e1bb0ef86d94ac1ee9dd879b0ce5b74432d7e68b0c8c9d967708b583"
 
 [[files]]
 file = "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
