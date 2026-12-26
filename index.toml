@@ -165,10 +165,6 @@ file = "mods/create_netherless-2.0.0-1.21.1.jar"
 hash = "67b3d46046eb9c661825df4f6d72098b4e7bdf2918c5b797b16d66ee957e189d"
 
 [[files]]
-file = "mods/create_plunger_plus-1.0.jar"
-hash = "9bf04e6b492be79b1f4c760b1eb4ff2c9b0d1ba06a215c319f2c55f45edfaa9a"
-
-[[files]]
 file = "mods/create_power_loader-2.0.5-mc1.21.1.jar"
 hash = "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7"
 
