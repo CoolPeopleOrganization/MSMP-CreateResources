@@ -61,10 +61,6 @@ file = "mods/SophisticatedSorter-neoforge-1.21.1-1.1.1.jar"
 hash = "e3787bffa443844122eee845f7099c7d2408b1bb9cde74e05ea790a6cbde8875"
 
 [[files]]
-file = "mods/additionalrecipes-1.7.0.jar"
-hash = "9dae22cd875742e021b123c0c467a492ca43493965a3ff85b4fc0ffe10bf9c48"
-
-[[files]]
 file = "mods/advancements_reloaded-0.6.1-neoforge-1.21.1.jar"
 hash = "af3816c2c220fe0196bfca5ec08638b510a3380f166c115d8c75c4d1e5c872b6"
 
