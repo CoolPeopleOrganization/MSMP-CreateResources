@@ -153,8 +153,8 @@ file = "mods/create_factory-0.7b-1.21.1.jar"
 hash = "a2dc0e9dd3c894e1373512035a6483701827a42e1f3da334da9457c124639f6e"
 
 [[files]]
-file = "mods/create_hotrock-1.20.1-0.2.1.jar"
-hash = "5d1cc48f4d7354d09a95b9e57a85b15e63bb26788626e22053ae4fa9b72df3ef"
+file = "mods/create_hotrock-1.21.1-0.2.1.jar"
+hash = "306d70a11f43e6a0e468a994c2a0e6ba1aa3142f4921e96663b9176dd74ca0d5"
 
 [[files]]
 file = "mods/create_hypertube-0.6.1-NEOFORGE.jar"
